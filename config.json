@@ -1,0 +1,12 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "copied",
+  "action_type": "composite",
+  "upstream": {
+    "repository": "apache/skywalking-eyes",
+    "synced_tag": "v0.9.0",
+    "synced_commit": "a196742f472feaffafea537ce5a2a4c3c53a8de4",
+    "archived": false
+  }
+}
